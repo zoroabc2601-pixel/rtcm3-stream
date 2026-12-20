@@ -1,0 +1,51 @@
+{
+  "author": "Zoro",
+  "bugs": {
+    "url": "https://github.com/zoroabc2601-pixel/rtcm3-stream/issues"
+  },
+  "description": "Zero-dependency RTCM 3.x GNSS correction stream decoder for Node.js: CRC-24Q framing with resynchronization, station coordinates, antenna/receiver descriptors, GLONASS biases and MSM 1-7 observations for GPS, GLONASS, Galileo, BeiDou, QZSS, SBAS and NavIC.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "homepage": "https://github.com/zoroabc2601-pixel/rtcm3-stream#readme",
+  "keywords": [
+    "rtcm",
+    "rtcm3",
+    "gnss",
+    "gps",
+    "glonass",
+    "galileo",
+    "beidou",
+    "msm",
+    "ntrip",
+    "rtk",
+    "corrections",
+    "decoder"
+  ],
+  "license": "MIT",
+  "main": "./src/index.js",
+  "name": "rtcm3-stream",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zoroabc2601-pixel/rtcm3-stream.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "type": "module",
+  "types": "./index.d.ts",
+  "version": "0.1.1"
+}
